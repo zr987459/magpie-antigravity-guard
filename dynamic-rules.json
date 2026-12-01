@@ -1,14 +1,15 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:29:37.605556+00:00",
+  "updatedAt": "2026-12-01T19:31:03.313980+00:00",
   "systemTag": "external_system_instructions",
   "clientMeta": {
     "cls": {
       "2.32.1": "1021296516",
       "2.35.2": "1029311855",
-      "2.36.0": "1031268331"
+      "2.36.0": "1031268331",
+      "2.37.0": "1033035865"
     },
-    "defaultVersion": "2.36.0"
+    "defaultVersion": "2.37.0"
   },
   "upstream": {
     "antigravity": {
