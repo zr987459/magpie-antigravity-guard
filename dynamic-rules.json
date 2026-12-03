@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T01:37:06.623794+00:00",
+  "updatedAt": "2026-12-03T05:39:00.130746+00:00",
   "systemTag": "external_system_instructions",
   "clientMeta": {
     "cls": {
@@ -15,14 +15,16 @@
     "antigravity": {
       "source": "github:magpie-community/plugins/main/packages/antigravity",
       "name": "@magpie-community/opencode-antigravity-auth",
-      "version": "0.2.5",
-      "index_mjsSha256": "97ff7ec6988bc49b044e9ceefdc82b229308bcb047a63a6c7235cb43c03e60b0",
-      "changed": false
+      "version": "0.2.6",
+      "index_mjsSha256": "2de9a51a4011f26b8566d96587c51a0a2c020fe085d3ea9dfc24a6e1f4c749a2",
+      "changed": true,
+      "previousVersion": "0.2.5",
+      "previousSha256": "97ff7ec6988bc49b044e9ceefdc82b229308bcb047a63a6c7235cb43c03e60b0"
     },
     "agyCli": {
       "source": "github:magpie-community/plugins/main/packages/agy-cli",
       "name": "@magpie-community/opencode-agy-cli-auth",
-      "version": "0.1.197",
+      "version": "0.1.199",
       "cloak_mjsSha256": "c6f199388794d76a251b7aaf5e3453018630d1770eef0d6739be10f8fe7d567b"
     },
     "bridge": {
