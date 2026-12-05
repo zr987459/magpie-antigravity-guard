@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T19:51:59.090678+00:00",
+  "updatedAt": "2026-12-05T23:52:59.407229+00:00",
   "systemTag": "external_system_instructions",
   "clientMeta": {
     "cls": {
@@ -23,7 +23,7 @@
     "agyCli": {
       "source": "github:magpie-community/plugins/main/packages/agy-cli",
       "name": "@magpie-community/opencode-agy-cli-auth",
-      "version": "0.1.223",
+      "version": "0.1.224",
       "cloak_mjsSha256": "c6f199388794d76a251b7aaf5e3453018630d1770eef0d6739be10f8fe7d567b"
     },
     "bridge": {
