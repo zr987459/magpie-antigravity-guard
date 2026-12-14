@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T16:29:38.409332+00:00",
+  "updatedAt": "2026-12-14T22:30:15.596178+00:00",
   "systemTag": "external_system_instructions",
   "clientMeta": {
     "cls": {
@@ -10,9 +10,10 @@
       "2.37.0": "1033035865",
       "2.38.0": "1035709027",
       "2.39.0": "1038497264",
-      "2.40.0": "1042482837"
+      "2.40.0": "1042482837",
+      "2.40.1": "1044234510"
     },
-    "defaultVersion": "2.40.0"
+    "defaultVersion": "2.40.1"
   },
   "upstream": {
     "antigravity": {
@@ -25,7 +26,7 @@
     "agyCli": {
       "source": "github:magpie-community/plugins/main/packages/agy-cli",
       "name": "@magpie-community/opencode-agy-cli-auth",
-      "version": "0.1.258",
+      "version": "0.1.259",
       "cloak_mjsSha256": "c6f199388794d76a251b7aaf5e3453018630d1770eef0d6739be10f8fe7d567b"
     },
     "bridge": {
