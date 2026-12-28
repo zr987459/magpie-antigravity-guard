@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T23:02:26.312600+00:00",
+  "updatedAt": "2026-12-28T01:02:25.716945+00:00",
   "systemTag": "external_system_instructions",
   "clientMeta": {
     "cls": {
@@ -26,9 +26,7 @@
       "name": "@magpie-community/opencode-antigravity-auth",
       "version": "0.2.10",
       "index_mjsSha256": "d4d1e8a73a1f2ebfd9688e05d9c35c462b69a0c70660027d8e9f1d8aaf60a69d",
-      "changed": true,
-      "previousVersion": "0.2.9",
-      "previousSha256": "1fbe959332a8c97f8211cd0702203c5f02a0942eb17fa9db15ea0ba7e5913d81"
+      "changed": false
     },
     "agyCli": {
       "source": "github:magpie-community/plugins/main/packages/agy-cli",
